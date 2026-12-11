@@ -2,7 +2,7 @@
   <img src="https://piixpal.dvkk.dev/readme?text=Hi,%20I%27m%20Mamun&pals=bitbug,sprout&theme=auto&credit=0" alt="Hi, I'm Mamun" />
 </p>
 
-Statistics and Computer Science student exploring AI, data, and software development through small Python and Java projects.
+Statistics and CS undergrad, learning and sharing about AI and data.
 
 <table>
   <tr>
