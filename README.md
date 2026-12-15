@@ -2,7 +2,7 @@
   <img src="https://piixpal.dvkk.dev/readme?text=Hi,%20I%27m%20Mamun&pals=bitbug,sprout&theme=auto&credit=0" alt="Hi, I'm Mamun" />
 </p>
 
-Statistics and CS undergrad, learning and sharing about AI and data.
+<p align="center">Statistics and CS undergrad from Cumilla, Bangladesh, learning and sharing about AI and data.</p>
 
 <table>
   <tr>
@@ -39,44 +39,23 @@ Statistics and CS undergrad, learning and sharing about AI and data.
 
 ---
 
-### Featured projects
+### Projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mamun-abdu/csv-describe">csv-describe</a></h3>
-      <code>Python</code>
-      <p>One-file CLI: mean / median / sd (or modes) for each CSV column. Stdlib only.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mamun-abdu/extsort">extsort</a></h3>
-      <code>Python</code>
-      <p>Sort files into folders by extension — a small utility I actually use.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mamun-abdu/bangla-pdfcheck">bangla-pdfcheck</a></h3>
-      <code>Python</code>
-      <p>Offline Bengali PDF text / Unicode checks without a cloud OCR call.</p>
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More</b></summary>
-<br/>
-
-- [nu-stats-cgpa-calculator](https://github.com/mamun-abdu/nu-stats-cgpa-calculator) — GPA & CGPA calculator for NU Bangladesh Statistics students, in English and Bangla (`JavaScript`) · [live demo](https://mamun-abdu.github.io/nu-stats-cgpa-calculator/)
-- [WishWeave](https://github.com/mamun-abdu/wishweave-showcase) — rough ideas → clearer next steps (`HTML`) · [live demo](https://mamun-abdu.github.io/wishweave-showcase/)
-- [copilot-adventure-game](https://github.com/mamun-abdu/copilot-adventure-game) — choose-your-own-adventure text game set in Cumilla (`Python`)
-- [copy-ninja](https://github.com/mamun-abdu/copy-ninja) — interactive Sharingan fan page (`HTML`, `CSS`, `JavaScript`) · [live demo](https://mamun-abdu.github.io/copy-ninja/)
-- [simple-stats-measurement-calculator](https://github.com/mamun-abdu/simple-stats-measurement-calculator) — count and measure basic statistical data points (`Python`)
-
-</details>
+| Project | What it does | Built with | Demo |
+|---|---|---|---|
+| [nu-stats-cgpa-calculator](https://github.com/mamun-abdu/nu-stats-cgpa-calculator) | GPA and CGPA calculator for National University Bangladesh Statistics students, in English and Bangla | JavaScript | [Live](https://mamun-abdu.github.io/nu-stats-cgpa-calculator/) |
+| [bangla-pdfcheck](https://github.com/mamun-abdu/bangla-pdfcheck) | Offline checker for Bengali PDF text layers and Unicode issues | Python | |
+| [csv-describe](https://github.com/mamun-abdu/csv-describe) | Summarizes each CSV column: mean, median and sd, or modes | Python | |
+| [extsort](https://github.com/mamun-abdu/extsort) | Sorts files into folders by extension, with a dry-run option | Python | |
+| [WishWeave](https://github.com/mamun-abdu/wishweave-showcase) | Turns a rough idea into a small build canvas and shows related ideas | HTML | [Live](https://mamun-abdu.github.io/wishweave-showcase/) |
+| [copilot-adventure-game](https://github.com/mamun-abdu/copilot-adventure-game) | Choose-your-own-adventure text game set on a day trip in Cumilla | Python | |
+| [copy-ninja](https://github.com/mamun-abdu/copy-ninja) | Interactive, fan-made Sharingan page | HTML, CSS, JavaScript | [Live](https://mamun-abdu.github.io/copy-ninja/) |
+| [simple-stats-measurement-calculator](https://github.com/mamun-abdu/simple-stats-measurement-calculator) | Prints the sum, count, mean and median of a sample list of numbers | Python | |
 
 ---
 
 ### Stack
 
 <p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,wordpress,git,bash" alt="Python, Java, SQL, HTML, CSS, WordPress, Git, Bash" /></a>
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,wordpress,git,bash" alt="Python, Java, SQL, HTML, CSS, WordPress, Git, Bash" />
 </p>
