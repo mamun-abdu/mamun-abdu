@@ -65,7 +65,10 @@ Statistics and CS undergrad, learning and sharing about AI and data.
 <summary><b>More</b></summary>
 <br/>
 
-- [WishWeave](https://github.com/mamun-abdu/wishweave-showcase) — rough ideas → clearer next steps (`HTML`)
+- [nu-stats-cgpa-calculator](https://github.com/mamun-abdu/nu-stats-cgpa-calculator) — GPA & CGPA calculator for NU Bangladesh Statistics students, in English and Bangla (`JavaScript`) · [live demo](https://mamun-abdu.github.io/nu-stats-cgpa-calculator/)
+- [WishWeave](https://github.com/mamun-abdu/wishweave-showcase) — rough ideas → clearer next steps (`HTML`) · [live demo](https://mamun-abdu.github.io/wishweave-showcase/)
+- [copilot-adventure-game](https://github.com/mamun-abdu/copilot-adventure-game) — choose-your-own-adventure text game set in Cumilla (`Python`)
+- [copy-ninja](https://github.com/mamun-abdu/copy-ninja) — interactive Sharingan fan page (`HTML`, `CSS`, `JavaScript`) · [live demo](https://mamun-abdu.github.io/copy-ninja/)
 - [simple-stats-measurement-calculator](https://github.com/mamun-abdu/simple-stats-measurement-calculator) — count and measure basic statistical data points (`Python`)
 
 </details>
