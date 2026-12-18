@@ -33,7 +33,7 @@
   <a href="https://x.com/mamunabdux" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/x.svg" alt="X" width="48" height="48" /></a>
   <a href="https://www.instagram.com/mamunabdux" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/instagram.svg" alt="Instagram" width="48" height="48" /></a>
   <a href="https://mamunabdu.hashnode.dev" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/hashnode.svg" alt="Hashnode" width="48" height="48" /></a>
-  <a href="mailto:hello@mamunabdu.pro.bd"><img src="./assets/icons/email.svg" alt="Email" width="48" height="48" /></a>
+  <a href="mailto:hello@mamunabdu.com"><img src="./assets/icons/email.svg" alt="Email" width="48" height="48" /></a>
   <a href="https://discord.com/users/1360221931105943652" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/discord.svg" alt="Discord" width="48" height="48" /></a>
 </p>
 
