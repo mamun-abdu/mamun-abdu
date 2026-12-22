@@ -49,9 +49,9 @@
       <p>One-file CLI: mean / median / sd (or modes) for each CSV column. Stdlib only.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/mamun-abdu/extsort">extsort</a></h3>
-      <code>Python</code>
-      <p>Sort files into folders by extension — a small utility I actually use.</p>
+      <h3><a href="https://github.com/mamun-abdu/uopeople-student-toolkit">Termwise</a></h3>
+      <code>JavaScript</code>
+      <p>Degree planner, grades, deadlines and APA 7 tools for University of the People students. <a href="https://mamun-abdu.github.io/uopeople-student-toolkit/">live demo</a></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/mamun-abdu/bangla-pdfcheck">bangla-pdfcheck</a></h3>
@@ -65,6 +65,7 @@
 <summary><b>More</b></summary>
 <br/>
 
+- [extsort](https://github.com/mamun-abdu/extsort) — sort files into folders by extension, a small utility I actually use (`Python`)
 - [nu-stats-cgpa-calculator](https://github.com/mamun-abdu/nu-stats-cgpa-calculator) — GPA & CGPA calculator for NU Bangladesh Statistics students, in English and Bangla (`JavaScript`) · [live demo](https://mamun-abdu.github.io/nu-stats-cgpa-calculator/)
 - [WishWeave](https://github.com/mamun-abdu/wishweave-showcase) — rough ideas → clearer next steps (`HTML`) · [live demo](https://mamun-abdu.github.io/wishweave-showcase/)
 - [copilot-adventure-game](https://github.com/mamun-abdu/copilot-adventure-game) — choose-your-own-adventure text game set in Cumilla (`Python`)
