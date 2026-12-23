@@ -19,7 +19,7 @@
   </tr>
   <tr>
     <td><b>Working on</b></td>
-    <td>Tiny Python CLIs and writing what I learn</td>
+    <td>Open-source student tools (Termwise), tiny Python CLIs, and writing what I learn</td>
   </tr>
   <tr>
     <td><b>Open to</b></td>
@@ -44,14 +44,14 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <h3><a href="https://github.com/mamun-abdu/uopeople-student-toolkit">Termwise</a></h3>
+      <code>JavaScript</code>
+      <p>Degree planner, CGPA/grade calculators, GMT-5 deadline clock, and APA 7 tools for UoPeople students. <a href="https://uopeople-student-toolkit.pages.dev">live app</a></p>
+    </td>
+    <td width="33%" valign="top">
       <h3><a href="https://github.com/mamun-abdu/csv-describe">csv-describe</a></h3>
       <code>Python</code>
       <p>One-file CLI: mean / median / sd (or modes) for each CSV column. Stdlib only.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/mamun-abdu/uopeople-student-toolkit">Termwise</a></h3>
-      <code>JavaScript</code>
-      <p>Degree planner, grades, deadlines and APA 7 tools for University of the People students. <a href="https://mamun-abdu.github.io/uopeople-student-toolkit/">live demo</a></p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/mamun-abdu/bangla-pdfcheck">bangla-pdfcheck</a></h3>
@@ -79,5 +79,5 @@
 ### Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,html,css,wordpress,git,bash" alt="Python, Java, SQL, HTML, CSS, WordPress, Git, Bash" />
+  <img src="https://skillicons.dev/icons?i=python,r,js,java,mysql,html,css,wordpress,git,bash" alt="Python, R, JavaScript, Java, MySQL, HTML, CSS, WordPress, Git, Bash" />
 </p>
